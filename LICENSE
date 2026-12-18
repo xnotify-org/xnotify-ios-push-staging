@@ -1,0 +1,226 @@
+XNOTIFY SDK LICENSE AGREEMENT
+Version 1.0 - 17 December 2026
+
+Copyright (c) 2026 E Ocean Private Limited. All rights reserved.
+
+This License Agreement ("License") governs the use of the XNotify software
+development kit contained in this repository, including its libraries,
+binaries, source code, sample code and documentation, and any updates to them
+(the "SDK"). The SDK is owned by E Ocean Private Limited ("XNotify", "we", "us").
+
+This repository is publicly accessible so that it can be downloaded by package
+managers and build tools. Public access does not grant any right to use the
+SDK. The SDK is licensed, not sold, and may be used only as set out below. By
+downloading, installing or using the SDK you accept this License. If you do
+not accept it, do not use the SDK.
+
+
+1. WHO MAY USE THE SDK
+
+1.1 You may use the SDK only if you are:
+
+  (a) a customer with a current written agreement with XNotify or an
+      authorised XNotify reseller for the XNotify service (an "Agreement"); or
+  (b) a person or organisation to whom XNotify has given trial or evaluation
+      access to the XNotify service in writing, for the duration and purpose
+      of that trial; or
+  (c) a contractor or agency acting for a person in (a) or (b), as described
+      in section 3.
+
+Each of these is an "Authorised User". Anyone else may view this repository
+but has no right to use the SDK.
+
+1.2 If you accept this License on behalf of an organisation, you confirm that
+you have authority to bind that organisation.
+
+
+2. WHAT YOU MAY DO
+
+Subject to this License and your Agreement, XNotify grants you a
+non-exclusive, non-transferable, non-sublicensable, revocable licence to:
+
+  (a) download and install the SDK;
+  (b) integrate the SDK, in unmodified form, into mobile applications that
+      you own or operate ("Your Apps"), solely to connect them to the XNotify
+      service;
+  (c) reproduce and distribute the SDK in compiled form only as an integrated
+      part of Your Apps, including through app stores and to your end users;
+      and
+  (d) use the documentation and sample code to build and support that
+      integration.
+
+
+3. AGENCIES AND CONTRACTORS
+
+A contractor or agency may use the SDK to build, test and maintain an app on
+behalf of an Authorised User under section 1.1(a) or (b), provided that it
+uses the SDK only for that Authorised User's apps and complies with this
+License. The Authorised User remains responsible for everything its
+contractors and agencies do with the SDK.
+
+
+4. CROSS-PLATFORM PLUGINS AND WRAPPERS
+
+4.1 You may include the SDK in a wrapper, bridge or plugin for a
+cross-platform framework (for example Flutter, React Native or Cordova) for
+use in Your Apps only.
+
+4.2 You may not publish or distribute such a wrapper, bridge or plugin to
+third parties, including on a public package registry, without XNotify's
+prior written permission.
+
+
+5. WHAT YOU MAY NOT DO
+
+Except where this License expressly allows it, or where the law gives you a
+right that cannot be excluded, you may not:
+
+  (a) sell, resell, rent, lease, sublicense or otherwise make the SDK
+      available to any third party as a standalone product or as part of
+      another SDK, library or developer tool;
+  (b) modify, adapt, translate or create derivative works of the SDK;
+  (c) reverse engineer, decompile or disassemble the SDK, or otherwise try to
+      derive its source code, internal structure or protocols;
+  (d) use the SDK with, or to connect to, any service other than the XNotify
+      service, or use it to build a competing product or service;
+  (e) remove, alter or hide any copyright, trademark or other notice in the
+      SDK;
+  (f) bypass or interfere with any security, licensing or usage control in
+      the SDK or the XNotify service; or
+  (g) use the SDK in breach of any applicable law or of the rules of the app
+      stores through which Your Apps are distributed.
+
+
+6. OWNERSHIP
+
+XNotify and its licensors own all rights, title and interest in the SDK,
+including all intellectual property rights. This License gives you no rights
+in the XNotify name, logos or trademarks. All rights not expressly granted are
+reserved.
+
+
+7. OPEN-SOURCE COMPONENTS
+
+The SDK may include or depend on third-party components released under
+open-source licences. Those components remain subject to their own licence
+terms, which are identified in the SDK or its documentation. Nothing in this
+License limits your rights under those terms, and where they conflict with
+this License, they prevail for that component.
+
+
+8. DATA, CONSENT AND PRIVACY
+
+8.1 The SDK collects and transmits data from Your Apps to the XNotify service
+as described in the documentation and your Agreement.
+
+8.2 You are responsible for Your Apps and for your end users. In particular,
+you are responsible for:
+
+  (a) giving your end users all notices and privacy disclosures required by
+      law and by the app stores, including accurate app-store privacy
+      declarations;
+  (b) obtaining and recording every consent and permission required before
+      the SDK collects data or delivers notifications; and
+  (c) complying with the data protection and privacy laws that apply to you
+      and your end users.
+
+8.3 XNotify's handling of that data is governed by your Agreement and any data
+processing terms that form part of it.
+
+
+9. UPDATES AND SUPPORT
+
+XNotify may release new versions of the SDK and may withdraw or stop
+supporting older versions. This License applies to every version unless a
+version is released with different terms. Support is provided only as set out
+in your Agreement.
+
+
+10. NO WARRANTY
+
+To the fullest extent permitted by law, the SDK is provided "as is" and "as
+available", without warranty of any kind, whether express, implied or
+statutory. XNotify disclaims all implied warranties, including warranties of
+merchantability, fitness for a particular purpose, title and non-infringement.
+XNotify does not warrant that the SDK will be error-free, uninterrupted or
+secure, or that it will work with any particular device, operating system
+version or third-party software. Any warranty given in your Agreement applies
+only as stated there.
+
+
+11. LIMITATION OF LIABILITY
+
+11.1 To the fullest extent permitted by law, XNotify is not liable for any
+indirect, incidental, special, consequential or punitive loss, or for loss of
+profits, revenue, data, goodwill or business, arising out of or in connection
+with the SDK or this License, even if it was advised that such loss was
+possible.
+
+11.2 If your Agreement contains a limit of liability, that limit applies to
+all claims under this License. If it does not, or you have no Agreement,
+XNotify's total liability arising out of or in connection with the SDK and
+this License is limited to the fees you paid to XNotify in the twelve months
+before the claim arose.
+
+11.3 Nothing in this License excludes or limits liability that cannot be
+excluded or limited by law.
+
+
+12. TERM AND TERMINATION
+
+12.1 This License starts when you first download or use the SDK and continues
+until it ends under this section.
+
+12.2 This License ends automatically when your Agreement or trial ends or
+expires, or if you breach this License. XNotify may also end it by written
+notice where your Agreement allows.
+
+12.3 When this License ends, you must stop using the SDK, stop distributing
+new versions of Your Apps that contain it, and remove it from Your Apps in
+your next release, and in any case within 30 days. Copies of Your Apps already
+installed by end users are not themselves a breach of this License, but the
+SDK in them may stop working.
+
+12.4 Sections 5, 6, 7, 8.2, 10, 11, 13 and 14 continue after this License
+ends.
+
+
+13. GOVERNING LAW AND COURTS
+
+13.1 If your Agreement states a governing law and a forum for disputes, they
+also apply to this License.
+
+13.2 Otherwise, this License is governed by the laws of Pakistan, and the
+courts of Karachi, Pakistan have exclusive jurisdiction over any dispute
+arising out of or in connection with it.
+
+13.3 XNotify may seek urgent or injunctive relief in any court with
+jurisdiction to protect its intellectual property.
+
+
+14. GENERAL
+
+14.1 If this License conflicts with your Agreement, your Agreement prevails,
+except that sections 5 and 6 of this License always apply.
+
+14.2 You may not assign or transfer this License without XNotify's prior
+written consent.
+
+14.3 If any part of this License is found unenforceable, the rest remains in
+effect.
+
+14.4 A failure or delay by XNotify in enforcing any right is not a waiver of
+that right.
+
+14.5 XNotify may update this License for future versions of the SDK. The
+License published with a version applies to that version.
+
+
+15. CONTACT
+
+Questions about this License, and requests for permissions it does not grant,
+should be sent to:
+
+E Ocean Private Limited
+29-C, Mezzanine Floor, Sunset Lane 01, Phase II, Ext, DHA, Karachi South
+legal@eocean.net
