@@ -2,7 +2,7 @@
 
 Push notifications, in-app messages, inbox and on-device reminders for iOS apps, for the xNotify
 **Staging** environment. This repository holds the Swift package for the prebuilt SDK.
-Current version: **4.3.10**.
+Current version: **4.3.11**.
 
 Event tracking is a separate package (`https://github.com/xnotify-org/xnotify-ios-events-staging`); add it only if your
 plan includes it.
@@ -16,7 +16,7 @@ plan includes it.
 ## Install
 
 1. In Xcode, open **File → Add Package Dependencies…**
-2. Paste `https://github.com/xnotify-org/xnotify-ios-push-staging` and choose **Dependency Rule: Up to Next Major Version** from `4.3.10`.
+2. Paste `https://github.com/xnotify-org/xnotify-ios-push-staging` and choose **Dependency Rule: Up to Next Major Version** from `4.3.11`.
 3. Add the `NotificationSDK` product to your **app** target and your **Notification Service Extension** target.
 
 Xcode also adds the shared **XNotifyStore** package (`https://github.com/xnotify-org/xnotify-ios-store`, 1.10.1 or a
